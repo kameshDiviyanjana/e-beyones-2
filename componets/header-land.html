@@ -1,0 +1,68 @@
+
+      <section class="hero hero-bg position-relative" id="home">
+  <div class="container position-relative">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <div class="hero-content">
+         
+          <h1 data-en="welcome to Our Modern Website" data-es="Bienvenido a Nuestro Sitio Web Moderno">
+            welcome to Our company
+          </h1>
+          <p data-en="Experience cutting-edge technology with responsive design, modern features, and seamless user experience." data-es="Experimenta tecnología de vanguardia con diseño responsivo, características modernas y experiencia de usuario perfecta.">
+            Experience cutting-edge technology with responsive design, modern features, and seamless user experience.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <img src="../asset/image/Hero-Background-Shape.svg" alt="Hero Shape" class="img-fluid hero-shape">
+</section>
+<style>
+    .hero-bg {
+  background-image: url('../asset/image/Hero Banner.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0;
+}
+
+.hero-shape {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white; 
+}
+
+@media (max-width: 768px) {
+  .hero-bg {
+    background-image: none !important;
+    background-color: var(--primary-color);
+    min-height: 300px;
+    padding: 60px 0;
+  }
+  .hero-content{
+    height: 500px;
+    margin-top: 100px;
+  }
+
+}
+
+</style>
+<script>
+
+setTimeout(typeLetter, 1000);
+
+</script>

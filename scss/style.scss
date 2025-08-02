@@ -1,0 +1,38 @@
+$primary-color: #007bff;
+$secondary-color: #6c757d;
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+}
+
+header {
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+
+  nav a {
+    color: $secondary-color;
+    font-weight: 500;
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+}
+
+#hero {
+  background: url('../img/hero-bg.jpg') no-repeat center center;
+  background-size: cover;
+  color: white;
+
+  h1 {
+    font-size: 3rem;
+    font-weight: bold;
+  }
+}
+
+footer {
+  background-color: #333;
+  color: white;
+}

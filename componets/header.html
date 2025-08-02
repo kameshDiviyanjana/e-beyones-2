@@ -1,0 +1,175 @@
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
+        <div class="container">
+           <div>
+             <a class="navbar-brand" href="#" data-en="Company Logo" data-es="Logo de la Empresa">Company Logo</a>
+              
+<select class="language-switcher  " id="lang-btn">
+  <option value="en" class="optio-text" selected>EN</option>
+  <option value="es" class="optio-text">ES</option>
+</select>
+
+           </div>
+            <div class="d-flex align-items-center">
+                
+              
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                        <img src="../asset/image/hamburger-menu-icon.svg" alt="Menu Icon" height="20px" class="navbar-toggler-ico">
+                </button>
+            </div>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home" data-en="Home" data-es="Inicio">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about" data-en="About Us" data-es="Acerca de">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features" data-en="Features" data-es="Características">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<style>
+
+ 
+
+.language-switcher {
+  background-color: rgba(255, 255, 255, 0.1); 
+  color: #fff;
+  border: 0.5px solid rgba(255, 255, 255, 0.3);
+  padding: 3px;
+  border-radius: 3px;
+  appearance: none;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  outline: none; 
+}
+.language-switcher option {
+  background-color: rgba(0, 0, 0, 0.6); 
+  color: #fff;
+}
+
+
+.navbar.scrolled {
+      background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+
+
+@media (max-width: 991.98px) {
+
+
+  .navbar {
+    padding: 12px;
+
+  }
+}
+
+  @media (max-width: 991.98px) {
+   
+ .navbar{
+    padding: 12px;
+ }
+    
+ .language-switcher {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
+  }
+  
+</style>
+
+ 
+    <script>
+      class LanguageSwitcher {
+    constructor() {
+        this.currentLang = 'en';
+        this.init();
+    }
+
+    init() {
+        const select = document.getElementById('lang-btn');
+        if (select) {
+            select.addEventListener('change', (e) => {
+                this.switchLanguage(e.target.value);
+            });
+        }
+    }
+
+    switchLanguage(lang) {
+        this.currentLang = lang;
+
+        // Update all text elements
+        document.querySelectorAll(`[data-${lang}]`).forEach(element => {
+            element.textContent = element.getAttribute(`data-${lang}`);
+        });
+    }
+}
+
+        class HamburgerMenu {
+            constructor() {
+                this.init();
+            }
+
+            init() {
+                const toggler = document.querySelector('.navbar-toggler');
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                
+                toggler.addEventListener('click', () => {
+                    toggler.classList.toggle('collapsed');
+                });
+
+                // Close menu when clicking on nav links
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    link.addEventListener('click', () => {
+                        if (window.innerWidth < 992) {
+                            $('#navbarNav').collapse('hide');
+                            toggler.classList.remove('collapsed');
+                        }
+                    });
+                });
+            }
+        }
+
+        // Smooth Scrolling using ES6
+        class SmoothScroll {
+            constructor() {
+                this.init();
+            }
+
+            init() {
+                document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        const target = document.querySelector(anchor.getAttribute('href'));
+                        if (target) {
+                            target.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                        }
+                    });
+                });
+            }
+        }
+
+          window.addEventListener('scroll', () => {
+    const navbar = document.getElementById('navbar');
+    if (window.scrollY > 10) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+
+    </script>

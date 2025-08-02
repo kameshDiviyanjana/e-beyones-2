@@ -1,0 +1,115 @@
+<style>
+  .about {
+    background-color: #f8f9fa;
+    padding: 4rem 0;
+  }
+
+  .about-content h2 {
+    font-size: clamp(2rem, 4vw, 2.5rem); /* Responsive font size */
+    color: #343a40;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-content p {
+    font-size: clamp(1rem, 2.5vw, 1.2rem); /* Responsive font size */
+    color: #6c757d;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+
+  .underline {
+    height: 3px;
+    width: 150px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    margin: 0 auto 2rem auto;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+  }
+
+  /* Mobile responsiveness */
+  @media (max-width: 768px) {
+    .about {
+      padding: 3rem 0;
+    }
+
+    .about-content {
+      padding: 0 1rem;
+    }
+
+    .underline {
+      width: 100px;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .about {
+      padding: 2rem 0;
+    }
+
+    .about-content h2 {
+      margin-bottom: 1rem;
+    }
+
+    .underline {
+      width: 80px;
+      margin-bottom: 1.5rem;
+    }
+  }
+
+  /* Tablet adjustments */
+  @media (min-width: 768px) and (max-width: 992px) {
+    .col-lg-8 {
+      max-width: 85%;
+    }
+  }
+
+  /* Large screen adjustments */
+  @media (min-width: 1200px) {
+    .about {
+      padding: 5rem 0;
+    }
+  }
+
+  /* Animation on scroll (optional) */
+  .about-content {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.8s ease forwards;
+  }
+
+  @keyframes fadeInUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  #about {
+    scroll-margin-top: 100px; /* Adjust based on your fixed header height */
+  }
+</style>
+
+<section class="about py-5" id="about">
+  <div class="container">
+    <div class="row justify-content-center align-items-center text-center">
+      <div class="col-12 col-sm-10 col-md-9 col-lg-8 col-xl-7">
+        <h2>
+          About Us
+          <div class="underline"></div>
+        </h2>
+
+        <p
+          data-en="We are a team of passionate developers and designers committed to creating exceptional digital experiences. Our expertise spans across web development, mobile applications, and innovative technology solutions that help businesses thrive in the digital landscape. With years of experience and a dedication to excellence, we transform ideas into reality."
+          data-es="Somos un equipo de desarrolladores apasionados y diseñadores comprometidos a crear experiencias digitales excepcionales. Nuestra experiencia abarca desarrollo web, aplicaciones móviles y soluciones tecnológicas innovadoras que ayudan a las empresas a prosperar en el panorama digital. Con años de experiencia y dedicación a la excelencia, transformamos ideas en realidad."
+        >
+          We are a team of passionate developers and designers committed to
+          creating exceptional digital experiences. Our expertise spans across
+          web development, mobile applications, and innovative technology
+          solutions that help businesses thrive in the digital landscape. With
+          years of experience and a dedication to excellence, we transform ideas
+          into reality.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

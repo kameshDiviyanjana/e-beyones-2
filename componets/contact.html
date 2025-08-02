@@ -1,0 +1,66 @@
+
+
+<section class="map-section" id="contact">
+    <div class="col-12 text-center mb-5">
+        <!-- <h2 class="testimonial-section-title ">Testimonials</h2> -->
+                    <h2 class="section-title">Contact <div class="underline"></div></h2>
+
+      </div>
+  <div class="map-container">
+  <div class="map-overlay"></div> <!-- Black transparent overlay -->
+
+    
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4561.861845575347!2d79.93738138277902!3d6.84479029431964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25069caa2f53b%3A0xe7eae3a8b1f1214d!2seBEYONDS%20eBusiness%20%26%20Digital%20Solutions!5e0!3m2!1sen!2slk!4v1754066628786!5m2!1sen!2slk"  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </iframe>
+  </div>
+</section>
+<style>
+  .map-container {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+      background: #fff;
+
+  }
+
+  .map-container iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border: 0;
+  }
+
+  .map-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 2;
+    transition: opacity 0.3s ease;
+    pointer-events: auto;
+  }
+
+  .map-overlay:hover {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .map-section {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .underline {
+    height: 3px;
+    width: 150px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    margin: 0 auto 2rem auto;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+  }
+</style>
+

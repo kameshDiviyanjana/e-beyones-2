@@ -1,0 +1,265 @@
+
+<section class="slider-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 text-center mb-5">
+        <h2 class="section-title">
+          Testimonials
+          <div class="underline"></div>
+        </h2>
+      </div>
+    </div>
+
+    <div class="swiper testimonialSwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="swiper-slide-content testimonial-card">
+               
+               <div 
+  class="testimonial-text" 
+  data-en="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum." 
+  data-es="Lorem ipsum en español: dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.">
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+</div>
+     <div class="testimonial-author">- Lorem ipsum dolor</div>
+                                    <div class="testimonial-position">Labore et dolore</div> 
+          
+        
+       
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="swiper-slide-content testimonial-card">
+           
+               <div 
+  class="testimonial-text" 
+  data-en="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum." 
+  data-es="Lorem ipsum en español: dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.">
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+</div>
+     <div class="testimonial-author">- Lorem ipsum dolor</div>
+                                    <div class="testimonial-position">Labore et dolore</div> 
+      
+        </div>
+          </div>
+        <div class="swiper-slide">
+          <div class="swiper-slide-content testimonial-card">
+       
+               <div 
+  class="testimonial-text" 
+  data-en="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum." 
+  data-es="Lorem ipsum en español: dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.">
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+</div>
+     <div class="testimonial-author">- Lorem ipsum dolor</div>
+                                    <div class="testimonial-position">Labore et dolore</div> 
+         
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper-button-prev testimonial-prev"></div>
+      <div class="swiper-button-next testimonial-next"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+:root {
+  --primary-blue: #00aaff;
+  --dark-blue: #003355;
+  --light-blue: #dbeeff;
+  --lighter-blue: #f0f9ff;
+  --gray: #6c757d;
+}
+ 
+body {
+  /* background: linear-gradient(to top, var(--lighter-blue), #ffffff); */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.slider-section {
+  padding: 4rem 1rem;
+  background: #fff;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.underline {
+  height: 3px;
+  width: 150px;
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  margin: 0 auto 2rem auto;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.swiper {
+  width: 100%;
+  height: auto;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+}
+
+.swiper-slide-content {
+  padding: 0 1rem;
+  width: 100%;
+}
+
+.testimonial-card {
+  /* background: linear-gradient(to bottom right, var(--light-blue), #b2dfff); */
+  border-radius: 30px;
+  padding: 2.5rem 2rem;
+  color: var(--dark-blue);
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.testimonial-text {
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: var(--gray);
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding: 0.5rem 1rem;
+}
+
+/* Stylized Quotation Marks */
+.testimonial-text::before {
+  content: "“";
+  font-size: 4rem;
+  color: var(--primary-blue);
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  opacity: 0.2;
+}
+
+.testimonial-text::after {
+  content: "”";
+  font-size: 4rem;
+  color: var(--primary-blue);
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  opacity: 0.2;
+}
+
+.testimonial-author {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #004477;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.testimonial-position {
+  font-style: italic;
+  font-size: 1rem;
+  color: #336688;
+    text-align: center;
+
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #a6aaac;
+  font-size: 50px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+
+/* ====== Responsive Design ====== */
+@media (max-width: 768px) {
+  .testimonial-card {
+    padding: 2rem 1.5rem;
+    border-radius: 20px;
+  }
+
+  .testimonial-text {
+    font-size: 1rem;
+    padding: 0.5rem;
+  }
+
+  .testimonial-text::before,
+  .testimonial-text::after {
+    font-size: 3rem;
+    top: -15px;
+    left: -15px;
+    bottom: -15px;
+    right: -15px;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonial-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .testimonial-text {
+    font-size: 0.95rem;
+  }
+
+  .testimonial-text::before,
+  .testimonial-text::after {
+    font-size: 2.5rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    display: none;
+  }
+}
+
+
+
+</style>
+
+<!-- === Swiper JS (init) === -->
+<script>
+  new Swiper('.testimonialSwiper', {
+    loop: true,
+    autoplay: {
+      delay: 4000,
+      disableOnInteraction: false,
+    },
+    navigation: {
+      nextEl: '.testimonial-next',
+      prevEl: '.testimonial-prev',
+    },
+    breakpoints: {
+      0: {
+        slidesPerView: 1,
+        spaceBetween: 20,
+      },
+      768: {
+        slidesPerView: 1,
+        spaceBetween: 30,
+      },
+      992: {
+        slidesPerView: 1,
+        spaceBetween: 40,
+      }
+    }
+  });
+</script>

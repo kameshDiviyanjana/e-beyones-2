@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Website</title>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css" rel="stylesheet">
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="css/style.css"/>
+
+  
+
+</head>
+<body>
+   
+      <div id="header-land"></div>
+
+  <div id="header"></div>
+
+    <div id="about"></div> 
+     <div id="news-slide"></div>
+
+        <div id="test-slide"></div>
+
+        <div id="contact-map"></div>
+                <div id="footer"></div>
+
+
+
+    
+   
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/4.6.2/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+
+    <script>
+       
+
+
+
+const loadPartial = async (id, url) => {
+  try {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`Failed to load ${url}`);
+    const html = await res.text();
+    const container = document.getElementById(id);
+
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = html;
+
+    Array.from(tempDiv.children).forEach((child) => {
+      if (child.tagName === 'SCRIPT') {
+        const script = document.createElement('script');
+        if (child.src) {
+          script.src = child.src;
+        } else {
+          script.textContent = child.textContent;
+        }
+        document.body.appendChild(script);
+      } else {
+        container.appendChild(child);
+      }
+    });
+
+  } catch (err) {
+    console.error(err);
+  }
+};
+
+const loadAll = async () => {
+  await Promise.all([
+    loadPartial('header', './componets/header.html'),
+    loadPartial('header-land', './componets/header-land.html'),
+    loadPartial('about', './componets/about.html'),
+    loadPartial('test-slide', './componets/testimouals-slider.html'),
+    loadPartial('news-slide', './componets/new-slider.html'),
+    loadPartial('contact-map', './componets/contact.html'),
+    loadPartial('footer', './componets/footer.html'),
+  ]);
+
+  // ✅ Initialize after all partials are loaded
+  new LanguageSwitcher();
+  new HamburgerMenu();
+  new SmoothScroll(); // make sure this class exists and works
+};
+
+document.addEventListener('DOMContentLoaded', loadAll);
+
+
+    </script>
+</body>
+</html>
